@@ -1,0 +1,24 @@
+{
+  "imagens_processadas": 200,
+  "imagens_com_anotacao_xml": 200,
+  "iou_minimo_avaliacao": 0.5,
+  "threads_opencv": 1,
+  "tempo_total_execucao_s_inclui_saida": 6.852111356000023,
+  "tempo_cpu_total_s_por_imagens": 6.161996,
+  "tempo_parede_total_processamento_s": 6.304144,
+  "imagens_por_segundo_processamento": 31.725163638394047,
+  "tempo_medio_por_imagem_s": 0.03152072,
+  "tempo_mediano_por_imagem_s": 0.0308185,
+  "tempo_p95_por_imagem_s": 0.03636339999999999,
+  "tempo_cpu_medio_por_imagem_s": 0.03080998,
+  "memoria_rss_maxima_observada_mb": 83.78125,
+  "avaliacao_global_classe_agnostica": {
+    "TP": 3,
+    "FP": 3799,
+    "FN": 148,
+    "precisao": 0.0007890583903208837,
+    "recall": 0.019867549668874173,
+    "F1": 0.001517834556033392
+  },
+  "observacao": "As métricas são calculadas apenas nas imagens com XML. A avaliação é classe-agnóstica: mede se uma região candidata coincide com algum dano anotado, não se D00/D10/D20/D40 foi classificado corretamente."
+}

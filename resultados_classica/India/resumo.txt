@@ -1,0 +1,19 @@
+RESUMO — VISÃO COMPUTACIONAL CLÁSSICA / RDD2022
+========================================================
+Imagens processadas: 200
+Imagens com XML: 200
+Tempo total de execução (inclui gravação): 6.852 s
+Tempo de processamento acumulado: 6.304 s
+Tempo de CPU acumulado nas imagens: 6.162 s
+Tempo médio por imagem: 0.0315 s
+Imagens por segundo: 31.73
+Memória RSS máxima observada: 83.78 MB
+
+Avaliação classe-agnóstica (IoU >= 0.50):
+  TP=3 | FP=3799 | FN=148
+  Precisão: 0.08%
+  Recall:   1.99%
+  F1-score: 0.15%
+
+IMPORTANTE: o algoritmo não classifica D00/D10/D20/D40. Ele apenas propõe regiões.
+As métricas acima medem localização aproximada contra as caixas XML do treino.
