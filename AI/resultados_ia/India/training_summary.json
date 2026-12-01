@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/home/usuario/Downloads/Visao_Computacional_022026-main/AI/resultados_ia/India/checkpoints/best_model.pth",
+  "best_epoch": 1,
+  "best_val_miou_pseudo_masks": 4.282441281242529e-05,
+  "best_val_loss": 1.0526711344718933,
+  "train_images": 160,
+  "validation_images": 40,
+  "classes": [
+    "background",
+    "D00",
+    "D10",
+    "D20",
+    "D40"
+  ],
+  "annotation_limitation": "Metricas de segmentacao comparadas a retangulos derivados de bounding boxes VOC; nao representam IoU com contorno pixel-a-pixel real."
+}

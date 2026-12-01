@@ -1,0 +1,46 @@
+{
+  "checkpoint": "/home/usuario/Downloads/Visao_Computacional_022026-main/AI/resultados_ia/India/checkpoints/best_model.pth",
+  "device": "cpu",
+  "images_processed": 200,
+  "image_size": 256,
+  "inference_only_measurements": true,
+  "training_cost_recorded": false,
+  "end_to_end_ms_per_image": {
+    "mean": 35.525043680054296,
+    "median": 34.1440074989805,
+    "p95": 43.29223310096494,
+    "min": 29.84057400135498,
+    "max": 56.077131999700214
+  },
+  "model_forward_ms_per_image": {
+    "mean": 31.515894419972028,
+    "median": 30.20174099947326,
+    "p95": 38.279003550997004,
+    "min": 25.84366500013857,
+    "max": 41.634702998635476
+  },
+  "process_cpu_time_ms_per_image": {
+    "mean": 281.25000000000017,
+    "median": 270.0000000000023,
+    "p95": 340.0000000000034,
+    "min": 230.00000000000398,
+    "max": 370.0000000000001
+  },
+  "process_cpu_equivalent_percent_per_image": {
+    "mean": 792.6080019092532,
+    "median": 795.9272148786879,
+    "p95": 822.5716682487226,
+    "min": 427.9819445853474,
+    "max": 844.3941743289837
+  },
+  "ram_rss_after_mb": {
+    "mean": 651.216328125,
+    "median": 652.5546875,
+    "p95": 652.765625,
+    "min": 620.890625,
+    "max": 652.765625
+  },
+  "images_per_second_end_to_end": 28.149156099741962,
+  "gpu_memory_metrics_available": false,
+  "note": "RAM RSS e uma amostra antes/depois da inferencia, nao o pico instantaneo. GPU memory e medida pelo PyTorch. CPU equivalente pode passar de 100% em processos multithread."
+}
