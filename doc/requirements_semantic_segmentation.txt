@@ -1,4 +1,0 @@
-numpy>=1.24
-opencv-python>=4.8
-psutil>=5.9
-torch>=2.2
