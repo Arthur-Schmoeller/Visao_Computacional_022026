@@ -629,20 +629,47 @@ def restore_mask(mask: np.ndarray, info: LetterboxInfo) -> np.ndarray:
 def draw_segmentation(image: np.ndarray, mask: np.ndarray, alpha: float = 0.42) -> np.ndarray:
     output = image.copy()
     colored = image.copy()
+
+    # Aplica uma cor para cada classe de dano.
     for class_id, color in CLASS_COLORS.items():
         selected = mask == class_id
+
         if not np.any(selected):
             continue
+
         colored[selected] = color
-        contours, _ = cv2.findContours(selected.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+    # Faz a combinação das imagens completas.
+    # Evita aplicar addWeighted diretamente em arrays indexados.
+    blended = cv2.addWeighted(
+        image,
+        1.0 - alpha,
+        colored,
+        alpha,
+        0.0
+    )
+
+    # Aplica a sobreposição somente nas regiões identificadas como danos.
+    any_damage = mask > 0
+
+    if np.any(any_damage):
+        output[any_damage] = blended[any_damage]
+
+    # Desenha os contornos depois da sobreposição para mantê-los visíveis.
+    for class_id, color in CLASS_COLORS.items():
+        selected = mask == class_id
+
+        if not np.any(selected):
+            continue
+
+        contours, _ = cv2.findContours(
+            selected.astype(np.uint8),
+            cv2.RETR_EXTERNAL,
+            cv2.CHAIN_APPROX_SIMPLE
+        )
+
         cv2.drawContours(output, contours, -1, color, 2)
 
-    any_damage = mask > 0
-    output[any_damage] = cv2.addWeighted(
-        image[any_damage], 1.0 - alpha,
-        colored[any_damage], alpha,
-        0,
-    )
     return output
 
 
